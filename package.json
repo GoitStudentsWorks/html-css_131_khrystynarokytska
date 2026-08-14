@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build --base=/our_project_replay/",
+    "build": "vite build --base=/html-css_131_khrystynarokytska/",
     "preview": "vite preview"
   },
   "devDependencies": {
